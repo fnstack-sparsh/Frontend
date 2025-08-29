@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(35, 181, 181);
+
+}
+.header_main div {
+  /* background-color: aliceblue; */
+}
+
+.name{
+  
+  width: 10000px;
+  background-color: red;
+}
+.header_main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  width: 100%;       
+  /* background-color: #f0f0f0;  */
+}
+
+
+.header_main img {
+  border-width: 2px;
+  border-style: calc();  
+  border-color: black;
+  width: 200px;
+  height: 200px;
+  margin-top: 10px;           
+}
